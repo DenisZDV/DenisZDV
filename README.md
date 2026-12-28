@@ -48,7 +48,7 @@ I approach engineering problems the same way I approached trade: follow the data
 - Return distribution modeling and probability analysis
 
 https://deniszdv.github.io/zapis-demo/
-https://pypi.org/project/harness-utils/
+<br>https://pypi.org/project/harness-utils/
 
 ---
 
